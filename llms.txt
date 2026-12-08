@@ -29,6 +29,9 @@
 - [Trusted Mommy Makeover Fl Brandon](https://local-business-guides.github.io/brandon-plastic-surgery/trusted-mommy-makeover-fl-brandon/): Trusted Mommy Makeover Fl Brandon: talk through a personal surgical plan with a Brandon team. Call Brandon Plastic Surgery to request a consultation.
 - [Best Mommy Makeover Fl near Brandon](https://local-business-guides.github.io/brandon-plastic-surgery/best-mommy-makeover-fl-near-brandon/): Best Mommy Makeover Fl near Brandon: compare options and discuss your goals with a local surgical team. Call Brandon Plastic Surgery to book a consultation.
 
+## Newsroom
+- [Brandon Patients Can Explore Mommy Makeover Options in Four New Formats](https://local-business-guides.github.io/brandon-plastic-surgery/news/2026-12-08-brandon-patients-can-explore-mommy-makeover/): Brandon Plastic Surgery has published a mommy makeover guide, YouTube video, podcast episode and SoundCloud audio version for local readers. (2026-12-08)
+
 ## Pages
 - [Mommy Makeover in Brandon, Florida](https://local-business-guides.github.io/brandon-plastic-surgery/): Explore surgical and non-surgical options with a Brandon team offering care in one local practice. Call +1813-681-5709.
 - [About Brandon Plastic Surgery](https://local-business-guides.github.io/brandon-plastic-surgery/about/): About Brandon Plastic Surgery, Brandon.
@@ -36,4 +39,5 @@
 
 ## Optional
 - [Sitemap](https://local-business-guides.github.io/brandon-plastic-surgery/sitemap.xml)
+- [News RSS feed](https://local-business-guides.github.io/brandon-plastic-surgery/news/rss.xml)
 - [Main resource site](https://brandon-plastic-surgery.localwebsites.chatgpt.site)
